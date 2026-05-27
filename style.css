@@ -1,0 +1,7 @@
+body { background: #dd97a0; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 30px; display: flex; }
+.block-order-0 { color: #3dd05c; font-size: 12px; margin-bottom: 5px; }
+.block-auth-1 { color: #4a9d46; font-size: 15px; margin-bottom: 5px; }
+.block-router-2 { color: #9c5f08; font-size: 13px; margin-bottom: 5px; }
+.block-cache-3 { color: #2a6554; font-size: 18px; margin-bottom: 5px; }
+.block-payment-4 { color: #830f37; font-size: 19px; margin-bottom: 5px; }
