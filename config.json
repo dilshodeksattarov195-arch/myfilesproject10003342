@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "databasefalculate",
+        "uuid": 24770904,
+        "checksum": "wsps88"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
